@@ -1,4 +1,6 @@
+# Kiros
 
+Grade 12 student in British Columbia. I build trading research tools, and I write down what I will test before I look at the data.
 
 ## Projects
 
