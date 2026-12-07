@@ -8,9 +8,10 @@ Grade 12 student in British Columbia. I build trading research tools, and I writ
   Claude Haiku 4.5's call on a single news headline (positive, negative or neutral) predict the sign of that stock's
   next-session return beyond the cross-sectional move in the same window? Collection is running. The readout is due in
   January 2027, and there is no result yet.
-- [PropExperiment](https://github.com/kirosli00tuff/PropExperiment): a self-running bot for prop firm funded accounts
-  on CME micro futures, starting with Topstep's XFA through the TopstepX API. Every strategy is frozen before it sees
-  data, and no strategy has passed yet.
+- [PropExperiment](https://github.com/kirosli00tuff/PropExperiment): a research harness that tests whether any
+  strategy could pass a prop firm evaluation on CME micro futures, starting with Topstep's Express Funded Account (XFA).
+  Every strategy is frozen before it sees data. No code has connected to TopstepX, nothing has traded, and no strategy
+  has passed yet.
 - [research-archive](https://github.com/kirosli00tuff/research-archive): 12 research projects from July to September
   2026, each in its own folder with its history kept and a one-page card.
 
